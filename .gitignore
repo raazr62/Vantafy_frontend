@@ -58,4 +58,3 @@ secrets/
 
 # dotenv environment variables file
 .env*.local
-config.bat
